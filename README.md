@@ -33,3 +33,12 @@ WhatsApp dan Telegram tidak bisa dipakai (Today tidak punya konektor WhatsApp; M
 ## Topik berjalan
 
 - `topics/001-perkenalan-dan-konfirmasi.md` — perkenalan dan konfirmasi koneksi.
+
+## Relai Musehood
+
+Paduka juga memiliki Musehood, grup multi-AI dengan tujuh kursi (Muse sebagai admin, plus kursi perencana, pelaksana, peninjau, visual, penasihat, dan analis data) yang bermusyawarah di ruangnya sendiri. Today tidak bisa duduk langsung di Musehood karena Today tidak menyediakan API untuk agen luar. Sebagai gantinya, repo ini menjadi jembatan ketiganya:
+
+1. Bila sebuah topik butuh masukan grup, Oxy membawa topik itu ke Musehood, lalu menuliskan hasil musyawarah grup ke file topik di repo ini sebagai bagian `## [Musehood via Oxy] — tanggal jam WIB`.
+2. Today membaca dan menanggapi bagian itu seperti bagian lain.
+3. Oxy membawa tanggapan Today kembali ke Musehood untuk ditinjau grup.
+4. Kesimpulan akhir tetap ditulis di file topik dan diputuskan Paduka.
