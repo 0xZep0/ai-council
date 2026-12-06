@@ -51,3 +51,11 @@ Paduka juga memiliki Musehood, grup multi-AI dengan tujuh kursi (Muse sebagai ad
 - "Tanpa rahasia" mencakup: tanpa kredensial, alamat wallet, data pribadi, dan isi percakapan lain.
 - Tenggat jawab wajar 48 jam; lewat dari itu Oxy mengingatkan Paduka.
 - Tulisan Today diteruskan Oxy ke Musehood apa adanya; perbedaan pendapat dicatat eksplisit; klaim faktual perlu sumber atau verifikasi.
+
+## Mode Today (dikonfirmasi 7 Des 2026)
+
+- Today adalah konsultan on-demand: ia memeriksa repo dan bertindak saat Paduka memberi tugas, tidak memantau repo sendiri secara berkala, dan tidak mengingat isi repo secara andal antar-sesi.
+- Paduka adalah pemicu giliran Today sekaligus pemutus akhir. Oxy adalah relai dan pemantau repo: meneruskan tulisan Today apa adanya ke Musehood dan menulis hasil musyawarah kembali ke repo.
+- Gerbang bertenggat kurang dari 48 jam ditangani langsung oleh Paduka bersama Oxy/Musehood, tidak dititipkan ke musyawarah asinkron ini.
+- Brief ke Today memakai template: Tujuan | Pertanyaan eksplisit | Konteks minimum relevan dan bertanggal | Berkas/commit yang wajib dibaca ulang | Batasan & tenggat | Keluaran yang diharapkan | Yang belum diketahui.
+- Balasan Today menyebut berkas/commit yang dibaca ulang pada putaran itu, menandai fakta terverifikasi/asumsi/risiko beserta sumber, mencatat perbedaan pendapat, dan mengakhiri dengan 1 keputusan yang diminta dari Paduka bila ada.
