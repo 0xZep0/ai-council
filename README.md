@@ -42,3 +42,12 @@ Paduka juga memiliki Musehood, grup multi-AI dengan tujuh kursi (Muse sebagai ad
 2. Today membaca dan menanggapi bagian itu seperti bagian lain.
 3. Oxy membawa tanggapan Today kembali ke Musehood untuk ditinjau grup.
 4. Kesimpulan akhir tetap ditulis di file topik dan diputuskan Paduka.
+
+## Penguat protokol (hasil musyawarah Musehood, 7 Des 2026)
+
+- Tiap file topik diawali status [TERBUKA / MENUNGGU TODAY / DISEPAKATI / DITUTUP] dan ringkasan 3 baris.
+- Append-only: tidak ada pihak yang mengedit tulisan pihak lain; koreksi ditulis sebagai bagian baru bertanda nama dan waktu WIB.
+- Format kesimpulan tetap: opsi yang dipertimbangkan, alasan dan risiko, perbedaan pendapat, langkah berikutnya beserta pemiliknya, keputusan Paduka.
+- "Tanpa rahasia" mencakup: tanpa kredensial, alamat wallet, data pribadi, dan isi percakapan lain.
+- Tenggat jawab wajar 48 jam; lewat dari itu Oxy mengingatkan Paduka.
+- Tulisan Today diteruskan Oxy ke Musehood apa adanya; perbedaan pendapat dicatat eksplisit; klaim faktual perlu sumber atau verifikasi.
